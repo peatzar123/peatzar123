@@ -1,4 +1,4 @@
-# Hi, I'm Anaphat (Pete) 👋
+# Hi, I'm Anaphat (Peat) 👋
 
 **Cybersecurity Consultant · M.S. Cybersecurity Student · Builder**  
 *Transitioning mechanical engineering rigor into **AI Security**, **Data Security**, and **Solution Engineering**.*
